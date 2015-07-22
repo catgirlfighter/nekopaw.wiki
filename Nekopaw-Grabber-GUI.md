@@ -1,5 +1,3 @@
-<img src="http://imagizer.imageshack.us/a/img100/4392/b264495eb8e2e5e94db20cc.png" align=right />
-
 # Preamble
 
 First and main rule of this application is 
