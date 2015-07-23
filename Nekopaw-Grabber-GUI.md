@@ -123,9 +123,6 @@ For any API-based boards (like danbooru or gelbooru) is enough to create md5=md5
 # Name formatting
 
 Using variables is not required, but it can help to name a file or distribute files by directories more clearly. In common situation is enough to chose directory to save, then by default will be used format `$fname$<($fn$)>.$ext$`. Default format will be used every time, when generated name is empty.
-
-WIP
-
 <table>
 <tr><th>variable</th><th>description</th><th>example</th></tr>
 <tr><td>$ext$</td><td>file extension</td><td>jpeg, gif</td></tr>
@@ -148,7 +145,6 @@ If variable or attribute's name does not exist, it will remain in file name.
 </table>
 
 To avoid unwanted keywords, you can isolate it using angle brackets:
-
 <table>
 <tr><th>example</th><th>result</th></tr>
 <tr><td>c:\<$bname$\>$short$< %author%> %id%</td><td>c:\sfbr 123456789<br />c:\imto Gidrant 987654321</td></tr>
@@ -158,7 +154,6 @@ Also isolation affects all symbols inside, ie you can make a construction like `
 You can isolate more than one name. In that case, text remains if one of them can be inserted. Those, that can't be inserted, will be deleted.
 
 Also now is possible to use a display format for keywords. If it's a date, then will be used datetime format, for all other will be used string-number format. It can be set up by writing a colon after a keyword's name.
-
 <table>
 <tr><th>example</th><th>source</th><th>result</th></tr>
 <tr><td>$nn:.2x$</td><td>15</td><td>0F</td></tr>
@@ -199,7 +194,7 @@ How do you know, what you need to use to achieve a desired result:
 <tr><td>ampm</td><td>As a/p but using "TimeAMString","TimePMString"</td><td></td><td></td></tr>
 </table>
 
-In addition to this formatting, different from the above options are affected by the following variables with their default value (default is determined by the OS):
+In addition to this formatting, different from above, options are affected by the following variables with their default value (default is determined by the OS):
 
 <table>
 <tr><th>name</th><th>example</th><th>name</th><th>example</th></tr>
