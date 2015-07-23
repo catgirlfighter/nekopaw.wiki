@@ -11,7 +11,7 @@ Resources are too different from each other, and there is no way to make only ON
 
 # Contents 
 WIP
- * [#First_screen First screen]
+ * [[First screen|#First_screen]]
  * [#New_list_screen New list screen]
  * [#Downloading Downloading]
  * [#Filter_features Filter features]
@@ -175,36 +175,39 @@ How do you know, what you need to use to achieve a desired result:
 <table>
 <tr><th>type</th><th>description</th><th>example</th><th>type</th><th>description</th><th>example</th></tr>
 <tr><td>d</td><td>Decimal</td><td>-123</td><td>e</td><td>Exponent</td><td>1.23456780000000E+004</td></tr>
-|| *f* || Fixed || 12345.68 || *g* || General || 12345.678 ||
-|| *n* || Number || 12,345,68 || *m* || Money || $12,345.68 (12 345,68р.) ||
-|| *p* || Pointer || 0069FC90 || *s* || String || Hello ||
-|| *u* || Unsigned decimal || 123 || *x* || Hexadecimal || 8C ||
+<tr><td>f</td><td>Fixed</td><td>12345.68</td><td>g</td><td>General</td><td>12345.678</td></tr>
+<tr><td>n</td><td>Number</td><td>12,345,68</td><td>m</td><td>Money</td><td>$12,345.68 (12 345,68р.)</td></tr>
+<tr><td>p</td><td>Pointer</td><td>0069FC90</td><td>s</td><td>String</td><td>Hello</td></tr>
+<tr><td>u</td><td>Unsigned decimal</td><td>123</td><td>x</td><td>Hexadecimal</td><td>8C</td></tr>
 </table>
 
-=== datetime format ===
-|| *key* || *description* || *key* || *description* || 
-|| *y* || Year last 2 digits (without leading zero) || *m* || Month number (without leading zero) ||
-|| *yy* || Year last 2 digits (with leading zero) || *mm* ||Month number as 2 digits ||
-|| *yyyy* ||  Year as 4 digits || *mmm* || Month using *`ShortMonthNames`* ||
-|| *d* || Day (without leading zero) || *mmmm* || Month using *`LongMonthNames`* ||
-|| *dd* || Day (with leading zero) || *h* || Hour (without leading zero) ||
-|| *ddd* || Month using *`ShortDayNames`* || *hh* || Hour (with leading zero) ||
-|| *dddd* || Month using *`LongDayNames`* || *n* || Minutes (without leading zero) ||
-|| *ddddd* || Day using *`ShortDateFormat`* || *nn* || Minutes (with leading zero) ||
-|| *dddddd* || Day using *`LongDateFormat`* || *s* || Seconds (without leading zero) ||
-|| *t* || Time using *`ShortTimeFormat`* || *ss* || Seconds (with leading zero) ||
-|| *tt* || Time using *`LongTimeFormat`* || *c* || *`ShortDateFormat`* + *`LongTimeFormat`* ||
-|| *am/pm* || Use after h : gives 12 hours + am/pm || */* || Substituted by *`DateSeparator`* value ||
-|| *a/p* || Use after h : gives 12 hours + a/p || *:* ||  Substituted by *`TimeSeparator`* value ||
-|| *ampm* || As a/p but using *`TimeAMString`*,*`TimePMString`* || || ||
-
+### datetime format
+<table>
+<tr><th>key</th><th>description</th><th>key</th><th>description</th></tr>
+<tr><td>y</td><td>Year last 2 digits (without leading zero)</td><td>m</td><td>Month number (without leading zero)</td></tr>
+<tr><td>yy</td><td>Year last 2 digits (with leading zero)</td><td>mm</td><td>Month number as 2 digits</td></tr>
+<tr><td>yyyy</td><td>Year as 4 digits</td><td>mmm</td><td>Month using "ShortMonthNames"</td></tr>
+<tr><td>d</td><td>Day (without leading zero)</td><td>mmmm</td><td>Month using "LongMonthNames"</td></tr>
+<tr><td>dd</td><td>Day (with leading zero)</td><td>h</td><td>Hour (without leading zero)</td></tr>
+<tr><td>ddd</td><td>Month using "ShortDayNames"</td><td>hh</td><td>Hour (with leading zero)</td></tr>
+<tr><td>dddd</td><td>Month using "LongDayNames"</td><td>n</td><td>Minutes (without leading zero)</td></tr>
+<tr><td>ddddd</td><td>Day using "ShortDateFormat"</td><td>nn</td><td>Minutes (with leading zero)</td></tr>
+<tr><td>dddddd</td><td>Day using "LongDateFormat"</td><td>s</td><td>Seconds (without leading zero)</td></tr>
+<tr><td>t</td><td>Time using "ShortTimeFormat"</td><td>ss</td><td>Seconds (with leading zero)</td></tr>
+<tr><td>tt</td><td>Time using "LongTimeFormat"</td><td>c</td><td>"ShortDateFormat" + "LongTimeFormat"</td></tr>
+<tr><td>am/pm</td><td>Use after h : gives 12 hours + am/pm</td><td>/</td><td>Substituted by "DateSeparator" value</td></tr>
+<tr><td>a/p</td><td>Use after h : gives 12 hours + a/p</td><td>:</td><td>Substituted by "TimeSeparator" value</td></tr>
+<tr><td>ampm</td><td>As a/p but using "TimeAMString","TimePMString"</td><td></td><td></td></tr>
+</table>
 
 In addition to this formatting, different from the above options are affected by the following variables with their default value (default is determined by the OS):
 
-|| *name* || *example* || *name* || *example* ||
-|| *`DateSeparator`* || . || *`TimeSeparator`* || : ||
-|| *`ShortDateFormat`* || dd/mm/yyyy || *`LongDateFormat`* || dd mmm yyyy ||
-|| *`TimeAMString`* || AM || *`TimePMString`* || PM ||
-|| *`ShortTimeFormat`* || hh:nn || *`LongTimeFormat`* || hh:nn:ss ||
-|| *`ShortMonthNames`* || Jan Feb ... || *`LongMonthNames`* || January, February ... ||
-|| *`ShortDayNames`* || Sun, Mon ... || *`LongDayNames`* || Sunday, Monday ... ||
+<table>
+<tr><th>name</th><th>example</th><th>name</th><th>example</th></tr>
+<tr><td>"DateSeparator"</td><td>.</td><td>"TimeSeparator"</td><td>:</td></tr>
+<tr><td>"ShortDateFormat"</td><td>dd/mm/yyyy</td><td>"LongDateFormat"</td><td>dd mmm yyyy</td></tr>
+<tr><td>"TimeAMString"</td><td>AM</td><td>"TimePMString"</td><td>PM</td></tr>
+<tr><td>"ShortTimeFormat"</td><td>hh:nn</td><td>"LongTimeFormat"</td><td>hh:nn:ss</td></tr>
+<tr><td>"ShortMonthNames"</td><td>Jan, Feb, ...</td><td>"LongMonthNames"</td><td>January, February, ...</td></tr>
+<tr><td>"ShortDayNames"</td><td>Sun, Mon, ...</td><td>"LongDayNames"</td><td>Sunday, Monday, ...</td></tr>
+</table>
