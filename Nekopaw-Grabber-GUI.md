@@ -166,6 +166,7 @@ How do you know, what you need to use to achieve a desired result:
  * **Width** - minimal length of string (filled with spaces).
  * **Precision** - leading zeros for decimal (ex. 000123), back zeros for fractional numbers (ex. 1.2300), maximum length for strings.
  * **Type** - value type.
+
 <table>
 <tr><th>type</th><th>description</th><th>example</th><th>type</th><th>description</th><th>example</th></tr>
 <tr><td>d</td><td>Decimal</td><td>-123</td><td>e</td><td>Exponent</td><td>1.23456780000000E+004</td></tr>
