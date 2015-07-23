@@ -11,7 +11,7 @@ Resources are too different from each other, and there is no way to make only ON
 
 # Contents 
 WIP
- * [[First screen|#First_screen]]
+ * [First screen](#First-screen)
  * [#New_list_screen New list screen]
  * [#Downloading Downloading]
  * [#Filter_features Filter features]
