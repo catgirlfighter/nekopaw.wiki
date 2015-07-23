@@ -11,18 +11,18 @@ Resources are too different from each other, and there is no way to make only ON
 
 # Contents 
 WIP
- * [First screen](#First-screen)
- * [#New_list_screen New list screen]
- * [#Downloading Downloading]
- * [#Filter_features Filter features]
- * [#Settings Settings]
-  * [#Interface Interface]
-  * [#Threads Threads]
-  * [#Proxy Proxy]
-  * [#Doubles Doubles]
- * [#Name_formatting Name formatting]
-  * [#string-number_format string-number format]
-  * [#datetime_format datetime format]
+ * [First screen](#first-screen)
+ * [New list screen](#new-list-screen)
+ * [Downloading](#downloading)
+ * [Filter features](#filter-features)
+ * [Settings](#settings)
+  * [Interface](#interface)
+  * [Threads](#threads)
+  * [Proxy](#proxy)
+  * [Doubles](#doubles)
+ * [Name formatting](#name-formatting)
+  * [string-number format](#string-number-format)
+  * [datetime format](#datetime-format)
 
 # First screen
 
