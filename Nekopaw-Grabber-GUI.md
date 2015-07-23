@@ -169,9 +169,9 @@ How do you know, what you need to use to achieve a desired result:
 
 <table>
 <tr><th>type</th><th>description</th><th>example</th><th>type</th><th>description</th><th>example</th></tr>
-<tr><td>d</td><td>Decimal</td><td>-123</td><td>e</td><td>Exponent</td><td>1.23456780000000E+004</td></tr>
+<tr><td>d</td><td>Decimal</td><td>-123</td><td>e</td><td>Exponent</td><td>1.2345678000E+004</td></tr>
 <tr><td>f</td><td>Fixed</td><td>12345.68</td><td>g</td><td>General</td><td>12345.678</td></tr>
-<tr><td>n</td><td>Number</td><td>12,345,68</td><td>m</td><td>Money</td><td>$12,345.68 (12 345,68р.)</td></tr>
+<tr><td>n</td><td>Number</td><td>12,345,68</td><td>m</td><td>Money</td><td>$12,345.68<br />12 345,68р.</td></tr>
 <tr><td>p</td><td>Pointer</td><td>0069FC90</td><td>s</td><td>String</td><td>Hello</td></tr>
 <tr><td>u</td><td>Unsigned decimal</td><td>123</td><td>x</td><td>Hexadecimal</td><td>8C</td></tr>
 </table>
