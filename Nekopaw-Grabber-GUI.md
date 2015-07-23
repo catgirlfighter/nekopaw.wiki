@@ -103,3 +103,20 @@ When downloading in progress, "Downloaded", "Size" and "Progress" fields will ap
 
 ### Proxy
 Proxy settings.
+
+### Doubles
+Rules to filter duplicates of pictures from list. Every rule working independently (like "OR" condition), and to count picture as a double must be fulfilled at last one of them. But every rule have it's own list of conditions. Conditions designer is available to edit existing rule or create a new one. In it, you need to point, which existing picture's fields (left side) should be compared to new picture's fields (right side). Condition "url = url OR url = source" will look like this:
+
+<table><tr><td>url</td><td>url</td></tr>
+<tr><td></td><td>source</td></tr>
+</table>
+
+ie to get a condition "OR" you need to leave first field empty. To get condition "url = url AND url = source) you need to put field name again instead of empty one:
+
+<table><tr><td>url</td><td>url</td></tr>
+<tr><td>url</td><td>source</td></tr>
+</table>
+
+For any API-based boards (like danbooru or gelbooru) is enough to create md5=md5 rule. For all other is much harder. Any way, if picture haven't a field, what should be compared, then rule will be ignored.
+
+**resources** - there you can preset typical settings for each resource (or for all using inheriting from "general").
