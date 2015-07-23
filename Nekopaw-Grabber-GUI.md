@@ -9,8 +9,7 @@ That means you're use it to download content only from known resources. And in t
 Resources are too different from each other, and there is no way to make only ONE way to download from all of them a the same time. They're have different search rules, keywords, storing methods and other. So, you must to know, how to work with resource you're using.
 
 
-# Contents 
-WIP
+# Contents
  * [First screen](#first-screen)
  * [New list screen](#new-list-screen)
  * [Downloading](#downloading)
